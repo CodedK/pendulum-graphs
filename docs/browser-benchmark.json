@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-14T20:24:18.215Z",
+  "browser": "153.0.8010.12",
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3090 (0x00002204) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "platform": "win32 10.0.26300",
+  "cpu": "Intel(R) Core(TM) Ultra 9 285K",
+  "viewport": "1440 × 940, DPR 1",
+  "frameRate": 59.63967695174984,
+  "defaultComputeMs": 1138.9000000059605,
+  "initialGpuObjects": [
+    "6",
+    "6"
+  ],
+  "finalGpuObjects": [
+    "6",
+    "6"
+  ],
+  "heapBeforeBytes": 39600000,
+  "heapAfterBytes": 39600000,
+  "measurements": {
+    "4": "2.49 cm",
+    "5": "90.22 cm",
+    "7": "3.94 m",
+    "5.00037": "90.20 cm"
+  },
+  "consoleErrors": 0
+}

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+type: software
+license: Apache-2.0
+message: "If you use Chaos Lab — The Geometry of Chaos in your research, please cite the software using the metadata below."
+title: "Chaos Lab — The Geometry of Chaos"
+authors:
+  - family-names: "Kalatzantonakis"
+    given-names: "Panagiotis"
+version: "1.0.2"
+date-released: "2026-12-14"
+repository-code: "https://github.com/CodedK/pendulum-graphs"
+url: "https://github.com/CodedK/pendulum-graphs"

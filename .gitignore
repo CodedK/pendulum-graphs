@@ -1,0 +1,16 @@
+node_modules/
+dist/
+test-results/
+.vite/
+.cache/
+*.log
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+# Local recordings
+/*.mp4
+/*.webm

@@ -1,0 +1,487 @@
+{
+  "date": "2026-12-14T20:24:39.884Z",
+  "cpu": "Intel(R) Core(TM) Ultra 9 285K",
+  "runtime": "v24.18.0",
+  "platform": "win32",
+  "results": [
+    {
+      "count": 1,
+      "integrationAndRecordingMs": 5.45089999999982,
+      "trajectoryMiB": 0.036651611328125,
+      "sampledMetricsMedianMs": 0.03250000000025466,
+      "graphAt7sMs": 0.46270000000004075,
+      "components": 1,
+      "edges": 0
+    },
+    {
+      "count": 300,
+      "integrationAndRecordingMs": 919.7744000000002,
+      "trajectoryMiB": 10.9954833984375,
+      "sampledMetricsMedianMs": 5.256800000000112,
+      "graphAt7sMs": 24.996299999999792,
+      "components": 77,
+      "edges": 1151
+    },
+    {
+      "count": 1000,
+      "integrationAndRecordingMs": 3174.4337,
+      "trajectoryMiB": 36.651611328125,
+      "sampledMetricsMedianMs": 55.98649999999998,
+      "graphAt7sMs": 322.0101999999997,
+      "components": 32,
+      "edges": 14062
+    }
+  ],
+  "presets": [
+    {
+      "name": "300 Pendulums — The Butterfly Effect",
+      "at": [
+        {
+          "t": 0,
+          "max_m": 0.000017453292519580156,
+          "maxEnergyChange_J": 0
+        },
+        {
+          "t": 4,
+          "max_m": 0.02492238210504088,
+          "maxEnergyChange_J": 1.3542255317133822e-8
+        },
+        {
+          "t": 5,
+          "max_m": 0.9022425332637201,
+          "maxEnergyChange_J": 1.6396433721865833e-7
+        },
+        {
+          "t": 7,
+          "max_m": 3.9413359955438154,
+          "maxEnergyChange_J": 3.483770427692434e-8
+        },
+        {
+          "t": 20,
+          "max_m": 3.9916169745976227,
+          "maxEnergyChange_J": 2.0936641220714591e-7
+        }
+      ]
+    },
+    {
+      "name": "One Thousand Pendulums",
+      "at": [
+        {
+          "t": 0,
+          "max_m": 0.000017453292519580156,
+          "maxEnergyChange_J": 0
+        },
+        {
+          "t": 4,
+          "max_m": 0.02492238210504088,
+          "maxEnergyChange_J": 1.3542535981514447e-8
+        },
+        {
+          "t": 5,
+          "max_m": 0.9022425332637201,
+          "maxEnergyChange_J": 1.6397078539398535e-7
+        },
+        {
+          "t": 7,
+          "max_m": 3.9833526107977297,
+          "maxEnergyChange_J": 3.484221267058274e-8
+        },
+        {
+          "t": 20,
+          "max_m": 3.9988966708921003,
+          "maxEnergyChange_J": 2.0955341639705694e-7
+        }
+      ]
+    },
+    {
+      "name": "Microscopic Differences",
+      "at": [
+        {
+          "t": 0,
+          "max_m": 1.745317310038666e-11,
+          "maxEnergyChange_J": 0
+        },
+        {
+          "t": 4,
+          "max_m": 2.4929682432458978e-8,
+          "maxEnergyChange_J": 1.3538652865463519e-8
+        },
+        {
+          "t": 5,
+          "max_m": 9.033176899976281e-7,
+          "maxEnergyChange_J": 1.5745185066862177e-7
+        },
+        {
+          "t": 7,
+          "max_m": 0.000043199574551620694,
+          "maxEnergyChange_J": 3.085836652871876e-8
+        },
+        {
+          "t": 20,
+          "max_m": 3.9942332875862117,
+          "maxEnergyChange_J": 1.5786985940735576e-7
+        }
+      ]
+    },
+    {
+      "name": "Identical Initial Conditions",
+      "at": [
+        {
+          "t": 0,
+          "max_m": 0,
+          "maxEnergyChange_J": 0
+        },
+        {
+          "t": 4,
+          "max_m": 0,
+          "maxEnergyChange_J": 1.3537515997086302e-8
+        },
+        {
+          "t": 5,
+          "max_m": 0,
+          "maxEnergyChange_J": 1.5745022352575688e-7
+        },
+        {
+          "t": 7,
+          "max_m": 0,
+          "maxEnergyChange_J": 3.085638056177231e-8
+        },
+        {
+          "t": 20,
+          "max_m": 0,
+          "maxEnergyChange_J": 8.128473538704384e-8
+        }
+      ]
+    },
+    {
+      "name": "Near-Equilibrium Motion",
+      "at": [
+        {
+          "t": 0,
+          "max_m": 0.00001745329251972405,
+          "maxEnergyChange_J": 0
+        },
+        {
+          "t": 4,
+          "max_m": 0.00001588516985911845,
+          "maxEnergyChange_J": 3.197442310920451e-14
+        },
+        {
+          "t": 5,
+          "max_m": 0.000010246578936575818,
+          "maxEnergyChange_J": 3.907985046680551e-14
+        },
+        {
+          "t": 7,
+          "max_m": 0.000009588531011970715,
+          "maxEnergyChange_J": 4.973799150320701e-14
+        },
+        {
+          "t": 20,
+          "max_m": 0.000012311254667985266,
+          "maxEnergyChange_J": 1.3500311979441904e-13
+        }
+      ]
+    },
+    {
+      "name": "High-Energy Motion",
+      "at": [
+        {
+          "t": 0,
+          "max_m": 0.000017453292519429713,
+          "maxEnergyChange_J": 0
+        },
+        {
+          "t": 4,
+          "max_m": 0.12450586612316404,
+          "maxEnergyChange_J": 1.3327095871318306e-8
+        },
+        {
+          "t": 5,
+          "max_m": 0.07181321588447459,
+          "maxEnergyChange_J": 2.1553990592337868e-8
+        },
+        {
+          "t": 7,
+          "max_m": 2.4318090304928903,
+          "maxEnergyChange_J": 3.9186019762382784e-8
+        },
+        {
+          "t": 20,
+          "max_m": 3.9964441303596905,
+          "maxEnergyChange_J": 3.959485681548358e-7
+        }
+      ]
+    },
+    {
+      "name": "Chaotic Divergence",
+      "at": [
+        {
+          "t": 0,
+          "max_m": 0.00034906584862616784,
+          "maxEnergyChange_J": 0
+        },
+        {
+          "t": 4,
+          "max_m": 0.018912093216227485,
+          "maxEnergyChange_J": 2.5846162543530227e-8
+        },
+        {
+          "t": 5,
+          "max_m": 0.012068044254465853,
+          "maxEnergyChange_J": 3.1694035840246215e-8
+        },
+        {
+          "t": 7,
+          "max_m": 0.011342709622882585,
+          "maxEnergyChange_J": 5.188793750221521e-8
+        },
+        {
+          "t": 20,
+          "max_m": 3.993286745806324,
+          "maxEnergyChange_J": 1.4537770454126075e-7
+        }
+      ]
+    },
+    {
+      "name": "Extreme Mass Ratio",
+      "at": [
+        {
+          "t": 0,
+          "max_m": 0.000017453292519580156,
+          "maxEnergyChange_J": 0
+        },
+        {
+          "t": 4,
+          "max_m": 0.0005148843640606711,
+          "maxEnergyChange_J": 3.0179414522990555e-11
+        },
+        {
+          "t": 5,
+          "max_m": 0.0016824652240703228,
+          "maxEnergyChange_J": 1.928457393773897e-10
+        },
+        {
+          "t": 7,
+          "max_m": 0.0036064369632069796,
+          "maxEnergyChange_J": 9.022116387313872e-12
+        },
+        {
+          "t": 20,
+          "max_m": 3.996997651744792,
+          "maxEnergyChange_J": 2.5359208066788597e-9
+        }
+      ]
+    },
+    {
+      "name": "Unequal Rod Lengths",
+      "at": [
+        {
+          "t": 0,
+          "max_m": 0.000010471975511611546,
+          "maxEnergyChange_J": 0
+        },
+        {
+          "t": 4,
+          "max_m": 0.0005901506008070246,
+          "maxEnergyChange_J": 8.014342967044286e-9
+        },
+        {
+          "t": 5,
+          "max_m": 0.003023962032025314,
+          "maxEnergyChange_J": 1.3242807739288764e-8
+        },
+        {
+          "t": 7,
+          "max_m": 0.010117253382000426,
+          "maxEnergyChange_J": 1.367139645935822e-8
+        },
+        {
+          "t": 20,
+          "max_m": 3.9950357883693433,
+          "maxEnergyChange_J": 4.1536818429221967e-7
+        }
+      ]
+    },
+    {
+      "name": "Moon Gravity",
+      "at": [
+        {
+          "t": 0,
+          "max_m": 0.000017453292519580156,
+          "maxEnergyChange_J": 0
+        },
+        {
+          "t": 4,
+          "max_m": 0.00007308961269517796,
+          "maxEnergyChange_J": 6.489031534329115e-12
+        },
+        {
+          "t": 5,
+          "max_m": 0.00011907817040468486,
+          "maxEnergyChange_J": 6.702194355057145e-12
+        },
+        {
+          "t": 7,
+          "max_m": 0.0002857968230383325,
+          "maxEnergyChange_J": 1.723554632349078e-11
+        },
+        {
+          "t": 20,
+          "max_m": 3.988835587401339,
+          "maxEnergyChange_J": 5.300386796136536e-10
+        }
+      ]
+    },
+    {
+      "name": "Mars Gravity",
+      "at": [
+        {
+          "t": 0,
+          "max_m": 0.000017453292519580156,
+          "maxEnergyChange_J": 0
+        },
+        {
+          "t": 4,
+          "max_m": 0.0006587095889701975,
+          "maxEnergyChange_J": 6.431832844100427e-11
+        },
+        {
+          "t": 5,
+          "max_m": 0.0020609195779384155,
+          "maxEnergyChange_J": 3.950670901531339e-10
+        },
+        {
+          "t": 7,
+          "max_m": 0.10805552500687604,
+          "maxEnergyChange_J": 4.5848835839024105e-10
+        },
+        {
+          "t": 20,
+          "max_m": 3.9907125263951846,
+          "maxEnergyChange_J": 1.1364414298498104e-8
+        }
+      ]
+    },
+    {
+      "name": "Low-Damping System",
+      "at": [
+        {
+          "t": 0,
+          "max_m": 0.000017453292519580156,
+          "maxEnergyChange_J": 0
+        },
+        {
+          "t": 4,
+          "max_m": 0.004073135492388885,
+          "maxEnergyChange_J": 4.80695852239068
+        },
+        {
+          "t": 5,
+          "max_m": 0.008369602651638478,
+          "maxEnergyChange_J": 5.083906964583983
+        },
+        {
+          "t": 7,
+          "max_m": 0.004222828292504445,
+          "maxEnergyChange_J": 7.732740340435756
+        },
+        {
+          "t": 20,
+          "max_m": 3.977585142613254,
+          "maxEnergyChange_J": 20.70222184792406
+        }
+      ]
+    },
+    {
+      "name": "Phase-Space Explorer",
+      "at": [
+        {
+          "t": 0,
+          "max_m": 0.017453070996747873,
+          "maxEnergyChange_J": 0
+        },
+        {
+          "t": 4,
+          "max_m": 0.041202905250285124,
+          "maxEnergyChange_J": 2.293328194014066e-9
+        },
+        {
+          "t": 5,
+          "max_m": 0.16973224424658,
+          "maxEnergyChange_J": 3.3353959594251137e-9
+        },
+        {
+          "t": 7,
+          "max_m": 2.1176236162882462,
+          "maxEnergyChange_J": 6.070415281556052e-9
+        },
+        {
+          "t": 20,
+          "max_m": 3.604476223088302,
+          "maxEnergyChange_J": 1.536766980336779e-8
+        }
+      ]
+    },
+    {
+      "name": "Graph Fragmentation",
+      "at": [
+        {
+          "t": 0,
+          "max_m": 0.0017453290304705628,
+          "maxEnergyChange_J": 0
+        },
+        {
+          "t": 4,
+          "max_m": 2.4838995632628116,
+          "maxEnergyChange_J": 1.4268881187717852e-8
+        },
+        {
+          "t": 5,
+          "max_m": 3.8049071831887677,
+          "maxEnergyChange_J": 2.2789222953178978e-7
+        },
+        {
+          "t": 7,
+          "max_m": 3.9755179722144387,
+          "maxEnergyChange_J": 7.088889830697553e-8
+        },
+        {
+          "t": 20,
+          "max_m": 3.9949267206074794,
+          "maxEnergyChange_J": 1.4435036632676201e-7
+        }
+      ]
+    },
+    {
+      "name": "A Thousand Times More Precise",
+      "at": [
+        {
+          "t": 0,
+          "max_m": 1.7453292592516945e-8,
+          "maxEnergyChange_J": 0
+        },
+        {
+          "t": 4,
+          "max_m": 0.000024922742999169635,
+          "maxEnergyChange_J": 1.3539125376382799e-8
+        },
+        {
+          "t": 5,
+          "max_m": 0.0009030668689631179,
+          "maxEnergyChange_J": 1.5758238092189458e-7
+        },
+        {
+          "t": 7,
+          "max_m": 0.043185524367652016,
+          "maxEnergyChange_J": 3.089122557753399e-8
+        },
+        {
+          "t": 20,
+          "max_m": 3.9966554370774743,
+          "maxEnergyChange_J": 2.1824032359063494e-7
+        }
+      ]
+    }
+  ]
+}

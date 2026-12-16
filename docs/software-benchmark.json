@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-03T09:45:49.956Z",
+  "browser": "153.0.8010.12",
+  "renderer": "Chromium ANGLE / SwiftShader (software WebGL 2)",
+  "platform": "win32 10.0.26300",
+  "cpu": "Intel(R) Core(TM) Ultra 9 285K",
+  "viewport": "1440 × 940, DPR 1",
+  "frameRate": 12.461059190031152,
+  "defaultComputeMs": 1384.1999999284744,
+  "initialGpuObjects": [
+    "6",
+    "6"
+  ],
+  "finalGpuObjects": [
+    "6",
+    "6"
+  ],
+  "heapBeforeBytes": 37300000,
+  "heapAfterBytes": 37300000,
+  "measurements": {
+    "4": "2.49 cm",
+    "5": "90.22 cm",
+    "7": "3.94 m",
+    "5.00037": "90.20 cm"
+  },
+  "consoleErrors": 0
+}

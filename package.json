@@ -1,0 +1,36 @@
+{
+  "name": "chaos-lab",
+  "private": true,
+  "version": "1.0.2",
+  "description": "Explore chaos in up to 1,000 double pendulums. Compare trajectories, measure how fast nearby starts diverge, and build graphs from the moving tips.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --configLoader runner --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build --configLoader runner",
+    "preview": "vite preview --configLoader runner",
+    "test": "vitest run --configLoader runner",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src tests scripts",
+    "format": "prettier --write src tests scripts",
+    "e2e": "node scripts/browser.mjs",
+    "benchmark": "node scripts/benchmark.mjs"
+  },
+  "dependencies": {
+    "@phosphor-icons/react": "2.1.10",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "4.7.0",
+    "eslint": "10.17.0",
+    "playwright-core": "1.63.0",
+    "prettier": "3.9.6",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.75.0",
+    "vite": "7.3.8",
+    "vitest": "4.1.12"
+  }
+}
